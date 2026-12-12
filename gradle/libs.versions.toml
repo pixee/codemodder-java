@@ -25,7 +25,7 @@ commons-jexl = { module= "org.apache.commons:commons-jexl3", version.ref = "comm
 commons-lang3 = "org.apache.commons:commons-lang3:3.12.0"
 commons-collections4 = "org.apache.commons:commons-collections4:4.4"
 contrast-sarif = "com.contrastsecurity:java-sarif:2.0"
-gson = "com.google.code.gson:gson:2.9.0"
+gson = "com.google.code.gson:gson:2.15.0"
 guice = { module = "com.google.inject:guice", version.ref = "guice" }
 immutables = "org.immutables:value:2.9.0"
 woodstox = { module = "com.fasterxml.woodstox:woodstox-core", version.ref = "woodstox" }
